@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" fill="none">
+  <defs>
+    <linearGradient id="goldLogo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF2D1"/>
+      <stop offset="45%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9A6F1D"/>
+    </linearGradient>
+    <linearGradient id="stoneLogo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A222D"/>
+      <stop offset="100%" stop-color="#0E1318"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Emblem Mark (Left) -->
+  <g transform="translate(10, 10)">
+    <!-- Keystone Hexagon Frame -->
+    <polygon points="50,4 92,26 92,74 50,96 8,74 8,26" fill="url(#stoneLogo)" stroke="url(#goldLogo)" stroke-width="2.5"/>
+    
+    <!-- Stone Facets -->
+    <polygon points="50,4 50,50 8,26" fill="rgba(255,255,255,0.04)"/>
+    <polygon points="50,4 92,26 50,50" fill="rgba(212,175,55,0.08)"/>
+    <polygon points="92,26 92,74 50,50" fill="rgba(0,0,0,0.2)"/>
+    <polygon points="50,96 8,74 50,50" fill="rgba(212,175,55,0.05)"/>
+    
+    <!-- Structural D & H Monogram -->
+    <path d="M38 30 H50 C59 30 65 37 65 50 C65 63 59 70 50 70 H38 Z" fill="none" stroke="url(#goldLogo)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="38" y1="26" x2="38" y2="74" stroke="#FFF2D1" stroke-width="4.5" stroke-linecap="round"/>
+    
+    <!-- Accent diamond -->
+    <polygon points="50,14 54,20 50,26 46,20" fill="url(#goldLogo)"/>
+  </g>
+
+  <!-- Typography (Right) -->
+  <g transform="translate(125, 20)">
+    <!-- Primary Brand Wordmark -->
+    <text x="0" y="44" font-family="'Cinzel', Georgia, serif" font-size="36" font-weight="700" fill="url(#goldLogo)" letter-spacing="4">DURHAM</text>
+    
+    <!-- Sub-Wordmark -->
+    <text x="3" y="68" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12" font-weight="600" fill="#E7EDF3" letter-spacing="6.5">CUSTOM HARDSCAPING</text>
+    
+    <!-- Fine Tagline & Geometric Rule -->
+    <line x1="3" y1="80" x2="60" y2="80" stroke="url(#goldLogo)" stroke-width="1.5" stroke-opacity="0.7"/>
+    <text x="68" y="83" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="9" font-weight="400" fill="#9FB0C5" letter-spacing="2.5">DUKE FOREST • HOPE VALLEY • TRINITY PARK</text>
+  </g>
+</svg>

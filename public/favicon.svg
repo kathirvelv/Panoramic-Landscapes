@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="goldFav" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFEBB3"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#8E6322"/>
+    </linearGradient>
+    <linearGradient id="stoneFav" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#25303E"/>
+      <stop offset="100%" stop-color="#0E1318"/>
+    </linearGradient>
+  </defs>
+  <!-- Background Shield / Keystone -->
+  <polygon points="50,6 90,26 90,74 50,94 10,74 10,26" fill="url(#stoneFav)" stroke="url(#goldFav)" stroke-width="3"/>
+  <!-- Inner Architectural Facet Lines -->
+  <line x1="50" y1="6" x2="50" y2="94" stroke="url(#goldFav)" stroke-width="1.5" stroke-opacity="0.6"/>
+  <line x1="10" y1="26" x2="90" y2="74" stroke="url(#goldFav)" stroke-width="1.2" stroke-opacity="0.4"/>
+  <line x1="10" y1="74" x2="90" y2="26" stroke="url(#goldFav)" stroke-width="1.2" stroke-opacity="0.4"/>
+  <!-- Central Chiseled D Monogram -->
+  <path d="M40 32 H50 C62 32 68 40 68 50 C68 60 62 68 50 68 H40 Z" fill="none" stroke="url(#goldFav)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="40" y1="32" x2="40" y2="68" stroke="#FFEBB3" stroke-width="5" stroke-linecap="round"/>
+</svg>
